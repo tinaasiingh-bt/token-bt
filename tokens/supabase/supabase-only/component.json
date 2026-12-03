@@ -57,6 +57,16 @@
       "type": "color"
     }
   },
+  "button-text-danger-background-active": {
+    "dark": {
+      "value": "{Rose.275}",
+      "type": "color"
+    },
+    "light": {
+      "value": "{Rose.35}",
+      "type": "color"
+    }
+  },
   "chat-default-transcribing-dot-height": {
     "value": "{size.4}",
     "type": "sizing"
