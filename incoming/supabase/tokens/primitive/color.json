@@ -509,6 +509,10 @@
     "300": {
       "value": "#636060",
       "type": "color"
+    },
+    "400": {
+      "value": "#363232",
+      "type": "color"
     }
   },
   "transparent": {

@@ -9,6 +9,16 @@
       "type": "color"
     }
   },
+  "color-icon-interactive-active-primary": {
+    "dark": {
+      "value": "{Sky-blue.300}",
+      "type": "color"
+    },
+    "light": {
+      "value": "{Blue.300}",
+      "type": "color"
+    }
+  },
   "color-status-error": {
     "dark": {
       "value": "{Red.50}",
@@ -46,6 +56,16 @@
     },
     "light": {
       "value": "{Sunset.250}",
+      "type": "color"
+    }
+  },
+  "color-text-interactive-active-primary": {
+    "dark": {
+      "value": "{Sky-blue.300}",
+      "type": "color"
+    },
+    "light": {
+      "value": "{Blue.300}",
       "type": "color"
     }
   },
@@ -94,6 +114,19 @@
         "type": "dropShadow"
       },
       "type": "color"
+    }
+  },
+  "elevation-overlay-popover": {
+    "light": {
+      "value": {
+        "x": "{X.0}",
+        "y": "{Y.8}",
+        "blur": "{blur.400}",
+        "spread": "{spread.0}",
+        "color": "{Black.400}",
+        "type": "dropShadow"
+      },
+      "type": "boxShadow"
     }
   },
   "family": {

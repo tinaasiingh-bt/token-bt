@@ -53,7 +53,7 @@
           "y": "{Y.8}",
           "blur": "{blur.400}",
           "spread": "{spread.0}",
-          "color": "{Black.400}",
+          "color": "{Black.800}",
           "type": "dropShadow"
         },
         "type": "boxShadow"
