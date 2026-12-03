@@ -723,6 +723,20 @@
             "value": "{Stone.300}",
             "type": "color"
           }
+        },
+        "subtle": {
+          "border": {
+            "value": "{Stone.400}",
+            "type": "color"
+          },
+          "fill": {
+            "value": "{Gray.100}",
+            "type": "color"
+          },
+          "text": {
+            "value": "{Stone.400}",
+            "type": "color"
+          }
         }
       }
     },
