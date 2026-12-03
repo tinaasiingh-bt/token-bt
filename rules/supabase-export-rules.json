@@ -962,6 +962,54 @@
   },
   {
    "table": "component",
+   "supabase": "tag-color-undetermined-subtle-border",
+   "theme": "light",
+   "set": "component/color-mode/light",
+   "path": "tag.color.undetermined.subtle.border",
+   "note": "added to Supabase 2026-12-02 (SDS-8170)"
+  },
+  {
+   "table": "component",
+   "supabase": "tag-color-undetermined-subtle-border",
+   "theme": "dark",
+   "set": "component/color-mode/dark",
+   "path": "tag.color.undetermined.subtle.border",
+   "note": "added to Supabase 2026-12-02 (SDS-8170)"
+  },
+  {
+   "table": "component",
+   "supabase": "tag-color-undetermined-subtle-fill",
+   "theme": "light",
+   "set": "component/color-mode/light",
+   "path": "tag.color.undetermined.subtle.fill",
+   "note": "added to Supabase 2026-12-02 (SDS-8170)"
+  },
+  {
+   "table": "component",
+   "supabase": "tag-color-undetermined-subtle-fill",
+   "theme": "dark",
+   "set": "component/color-mode/dark",
+   "path": "tag.color.undetermined.subtle.fill",
+   "note": "added to Supabase 2026-12-02 (SDS-8170)"
+  },
+  {
+   "table": "component",
+   "supabase": "tag-color-undetermined-subtle-text",
+   "theme": "light",
+   "set": "component/color-mode/light",
+   "path": "tag.color.undetermined.subtle.text",
+   "note": "added to Supabase 2026-12-02 (SDS-8170)"
+  },
+  {
+   "table": "component",
+   "supabase": "tag-color-undetermined-subtle-text",
+   "theme": "dark",
+   "set": "component/color-mode/dark",
+   "path": "tag.color.undetermined.subtle.text",
+   "note": "added to Supabase 2026-12-02 (SDS-8170)"
+  },
+  {
+   "table": "component",
    "supabase": "tile-hover-background-color",
    "theme": "light",
    "set": "component/color-mode/light",
@@ -3052,6 +3100,13 @@
    "theme": "",
    "set": "primitive/color",
    "path": "Stone.300"
+  },
+  {
+   "table": "primitive",
+   "supabase": "stone-400",
+   "theme": "",
+   "set": "primitive/color",
+   "path": "Stone.400"
   },
   {
    "table": "primitive",
